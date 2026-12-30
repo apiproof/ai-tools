@@ -13,7 +13,11 @@
 
 ## The list
 
+<!-- list: written by a program, do not edit -->
+
 No tools yet. A row appears here when a tool that is in the directory shows the APIProof badge in its repository's README and our daily check sees it.
+
+<!-- /list -->
 
 The badge step is not open yet. It opens together with accounts on apiproof.com; this page is updated then.
 
