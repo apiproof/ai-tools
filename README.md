@@ -54,8 +54,6 @@ No tool shows the badge yet. The first one to add it stands here alone.
 
 <!-- /list -->
 
-The badge step is not open yet. It opens together with accounts on apiproof.com; this page is updated then.
-
 <br>
 
 ## How a tool gets here
