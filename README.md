@@ -27,7 +27,7 @@ The badge step is not open yet. It opens together with accounts on apiproof.com;
 2. **Once it is listed, put the badge in the README of its repository.** The line for your tool will be in your account on apiproof.com, under "My AI tools". It looks like this:
 
    ```markdown
-   [![Listed on APIProof](https://apiproof.com/badge/listed.svg)](https://apiproof.com/ai-tools/your-tool/)
+   [![Listed on APIProof](https://apiproof.com/badge/listed-small.svg)](https://apiproof.com/ai-tools/your-tool/)
    ```
 
 3. **Wait for the next daily check.** The row appears here by itself.
