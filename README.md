@@ -22,7 +22,21 @@
 
 <!-- list: written by a program, do not edit -->
 
-No tool shows the badge yet. The first one to add it stands here alone.
+<p align="center"><b>1</b> tool in <b>1</b> group. Inside a group, the newest badge first.</p>
+
+<p align="center">
+<a href="#plugins-and-skills"><img src="assets/groups/plugins-and-skills.svg" width="19%" alt="Plugins and skills: 1"></a>
+</p>
+
+<br>
+
+### Plugins and skills
+
+Skill packs, plugins, rules and helpers that make a coding agent better at your work. &nbsp;<sub>1 here &nbsp;·&nbsp; <a href="#the-list">all groups</a></sub>
+
+<table>
+<tr><td width="50%" valign="top"><p><a href="https://apiproof.com/ai-tools/context-bridge/"><b>context-bridge</b></a><br><sub><a href="https://github.com/serdardb/context-bridge">serdardb/context-bridge</a></sub></p><p>Switch between Claude Code, Codex, Grok and other agents without losing the conversation</p><img src="https://apiproof.com/badge/ai/context-bridge.svg" height="20" alt="Free"></td><td width="50%"></td></tr>
+</table>
 
 <br>
 
@@ -38,7 +52,7 @@ No tool shows the badge yet. The first one to add it stands here alone.
 
 **Editor extensions** &nbsp;[avante.nvim](https://apiproof.com/ai-tools/avante-nvim/) · [Claude Code for VS Code](https://apiproof.com/ai-tools/claude-code-vscode/) · [claudecode.nvim](https://apiproof.com/ai-tools/claudecode-nvim/) · [Cline](https://apiproof.com/ai-tools/cline/) · [CodeCompanion.nvim](https://apiproof.com/ai-tools/codecompanion-nvim/) · [copilot.lua](https://apiproof.com/ai-tools/copilot-lua/) · [CopilotChat.nvim](https://apiproof.com/ai-tools/copilotchat-nvim/) · [gptel](https://apiproof.com/ai-tools/gptel/) · [Junie](https://apiproof.com/ai-tools/junie/) · [Kilo Code](https://apiproof.com/ai-tools/kilo-code/) · [twinny](https://apiproof.com/ai-tools/twinny/)
 
-**Plugins and skills** &nbsp;[AGENTS.md](https://apiproof.com/ai-tools/agents-md/) · [Anthropic Skills](https://apiproof.com/ai-tools/anthropic-skills/) · [Beads (bd)](https://apiproof.com/ai-tools/beads/) · [BMad Method](https://apiproof.com/ai-tools/bmad-method/) · [ccstatusline](https://apiproof.com/ai-tools/ccstatusline/) · [ccusage](https://apiproof.com/ai-tools/ccusage/) · [Claude Plugins (claude-plugins-official)](https://apiproof.com/ai-tools/claude-plugins-official/) · [Claude Squad](https://apiproof.com/ai-tools/claude-squad/) · [context-bridge](https://apiproof.com/ai-tools/context-bridge/) · [OpenSpec](https://apiproof.com/ai-tools/openspec/) · [Project Context Pack](https://apiproof.com/ai-tools/project-context-pack/) · [skills](https://apiproof.com/ai-tools/skills-cli/) · [Spec Kit](https://apiproof.com/ai-tools/spec-kit/) · [Superpowers](https://apiproof.com/ai-tools/superpowers/)
+**Plugins and skills** &nbsp;[AGENTS.md](https://apiproof.com/ai-tools/agents-md/) · [Anthropic Skills](https://apiproof.com/ai-tools/anthropic-skills/) · [Beads (bd)](https://apiproof.com/ai-tools/beads/) · [BMad Method](https://apiproof.com/ai-tools/bmad-method/) · [ccstatusline](https://apiproof.com/ai-tools/ccstatusline/) · [ccusage](https://apiproof.com/ai-tools/ccusage/) · [Claude Plugins (claude-plugins-official)](https://apiproof.com/ai-tools/claude-plugins-official/) · [Claude Squad](https://apiproof.com/ai-tools/claude-squad/) · [OpenSpec](https://apiproof.com/ai-tools/openspec/) · [Project Context Pack](https://apiproof.com/ai-tools/project-context-pack/) · [skills](https://apiproof.com/ai-tools/skills-cli/) · [Spec Kit](https://apiproof.com/ai-tools/spec-kit/) · [Superpowers](https://apiproof.com/ai-tools/superpowers/)
 
 **Frameworks** &nbsp;[Agent Development Kit (ADK)](https://apiproof.com/ai-tools/google-adk/) · [AI SDK](https://apiproof.com/ai-tools/vercel-ai-sdk/) · [Claude Agent SDK for Python](https://apiproof.com/ai-tools/claude-agent-sdk/) · [CrewAI](https://apiproof.com/ai-tools/crewai/) · [DSPy](https://apiproof.com/ai-tools/dspy/) · [LangChain](https://apiproof.com/ai-tools/langchain/) · [LangGraph](https://apiproof.com/ai-tools/langgraph/) · [LiveGen](https://apiproof.com/ai-tools/livegen/) · [LlamaIndex Framework](https://apiproof.com/ai-tools/llamaindex/) · [Mastra](https://apiproof.com/ai-tools/mastra/) · [Microsoft Agent Framework](https://apiproof.com/ai-tools/microsoft-agent-framework/) · [OpenAI Agents SDK](https://apiproof.com/ai-tools/openai-agents-sdk/) · [Pydantic AI](https://apiproof.com/ai-tools/pydantic-ai/) · [smolagents](https://apiproof.com/ai-tools/smolagents/)
 
